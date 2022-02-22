@@ -24,7 +24,7 @@
 
 11. **How to Test Endpoints**
 
-12. **Collaboration**
+[12. **Collaboration**](https://github.com/scaleracademy/twitter-backend-java/wiki/Collaboration)
 
 13. **Working with issues**
 
