@@ -1,44 +1,43 @@
-[01. **Home**](https://github.com/scaleracademy/twitter-backend/wiki)
+[01. **Home**](Home)
 
-[02. **How to Contribute**](https://github.com/scaleracademy/twitter-backend/wiki/How-to-Contribute) _(needs splitting)_
+[02. **How to Contribute**](How-to-Contribute)
 
-[03. **Entity Design**](https://github.com/scaleracademy/twitter-backend/wiki/Entity-Design)
+[03. **Entity Design**](Entity-Design)
 
-[04. **Technology Selection**](https://github.com/scaleracademy/twitter-backend-java/wiki/Technology-selections)
+[04. **Technology Selection**](Technology-Selections)
 
-05. **Installation**
+[05. **Installation**](Installation)
 
-[06. **Lombok Configuration**](https://github.com/scaleracademy/twitter-backend-java/wiki/Lombok-Configuration)
+[06. **Lombok Configuration**](Lombok-Configuration)
 
-07. **Project Configuration**
+[07. **Project Configuration**](Project-Configuration)
 
-08. **IDE Instructions**
+[08. **IDE Instructions**](IDE-Instructions)
 
-09. **Milestones and Versioning**
+[09. **Milestones and Versioning**](Milestones-and-Versioning)
 
-[10. **API Endpoints Overview**](https://github.com/scaleracademy/twitter-backend/wiki/API-Endpoints)
+[10. **API Endpoints Overview**](API-Endpoints)
 
-&nbsp;&nbsp; [10.1 **Request and Response Models**](https://github.com/scaleracademy/twitter-backend-java/wiki/Request-and-Response-Models)
+&nbsp;&nbsp; [10.1 **Request and Response Models**](Request-and-Response-Models)
 
-&nbsp;&nbsp; [10.2 **Detailed API Documentation**](https://github.com/scaleracademy/twitter-backend-java/wiki/Detailed-API-Documentation)
+&nbsp;&nbsp; [10.2 **Detailed API Documentation**](Detailed-API-Documentation)
 
-11. **How to Test Endpoints**
+[11. **How to Test Endpoints**](How-to-Test-Endpoints)
 
-[12. **Collaboration**](https://github.com/scaleracademy/twitter-backend-java/wiki/Collaboration)
+[12. **Collaboration**](Collaboration)
 
-13. **Working with issues**
+[13. **Working with Issues**](Working-with-issues)
 
-14. **Reviewing pull requests**
+[14. **Reviewing Pull Requests**](Reviewing-pull-requests)
 
-[15. **Static analysis**](https://github.com/scaleracademy/twitter-backend-java/wiki/Static-Analysis)
+[15. **Static Analysis**](Static-Analysis)
 
-16. **Roadmap**
+[16. **Roadmap**](Roadmap)
 
-[17. **Team**](https://github.com/scaleracademy/twitter-backend-java/wiki/Team)
+[17. **Team**](Team)
 
-[18. **Known issues**](https://github.com/scaleracademy/twitter-backend-java/wiki/Known-issues)
+[18. **Known Issues**](Known-issues)
 
-[19. **Getting help**](https://github.com/scaleracademy/twitter-backend-java/wiki/Getting-Help)
+[19. **Getting Help**](Getting-Help)
 
-20. **Recognizing contributors**
-
+[20. **Recognizing Contributors**](Recognizing-contributors)
