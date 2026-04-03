@@ -15,17 +15,15 @@
   "jwt": "JSON.Web.Token"
 }
 ```
-Authenticate the User and provides them with a JWT token as a response
+Authenticate the User and provide them with a JWT token as a response.
 
-
+---
 
 ## User Related APIs
 
 ### `GET` `/users/@{username}`
-#### Request
-```bash
-curl -X GET "http://localhost:8082/users/%40first"
-```
+#### Headers
+`Authorization: Bearer <token>` (Optional for public view)
 
 #### Response
 ```json
@@ -40,13 +38,11 @@ curl -X GET "http://localhost:8082/users/%40first"
   "verified": false
 }
 ```
-Get details of a given user by username
+Get details of a given user by username.
 
 ### `GET` `/users/{userid}`
-#### Request
-```bash
-curl -X GET "http://localhost:8082/users/30761418-70e6-46dc-8af5-17670e78f293"
-```
+#### Headers
+`Authorization: Bearer <token>` (Optional for public view)
 
 #### Response
 ```json
@@ -61,7 +57,7 @@ curl -X GET "http://localhost:8082/users/30761418-70e6-46dc-8af5-17670e78f293"
   "verified": false
 }
 ```
-Get details of a given user by userid
+Get details of a given user by userid.
 
 ### `POST` `/users`
 #### Request
@@ -87,14 +83,15 @@ Get details of a given user by userid
   "verified": false
 }
 ```
-Create a new user
+Create a new user.
 
 ### `PATCH` `/users` 🔒 
+#### Headers
+`Authorization: Bearer <token>`
+
 #### Request
 ```json
 {
-  "id": "30761418-70e6-46dc-8af5-17670e78f293",
-  "username": "first",
   "name": "Nice Name",
   "avatar": "URL://updated-picture.png",
   "bio": "Updated Bio"
@@ -114,217 +111,104 @@ Create a new user
   "verified": false
 }
 ```
-Update bio/name/image etc of an user
+Update bio/name/image of the authenticated user.
 
 ### `PUT` `/users/{userid}/follow` 🔒 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Headers
+`Authorization: Bearer <token>`
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Follow the given user
+`201 Created`
+Follow the given user.
 
 ### `DELETE` `/users/{userid}/follow` 🔒 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Headers
+`Authorization: Bearer <token>`
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Un-follow the given user
+`201 Created` (Success)
+Un-follow the given user.
 
 ### `GET` `/users/{userid}/followers` 📃 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Headers
+`Authorization: Bearer <token>`
+
+#### Query Parameters
+- `page` (int): Page number.
+- `size` (int): Items per page.
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Get a list of all followers of this user
+Spring Data `Page<User>` object.
+Get a paginated list of all followers of this user.
 
-### `GET` `/users/{userid}/followings` 📃 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
-
-#### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Get a list of all following of this user
-
-
-
+---
 
 ## Post Related APIs
 
 ### `GET` `/posts` 📃 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Query Parameters
+- `page` (int): Page number.
+- `size` (int): Items per page.
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Get the list of all posts
+Spring Data `Page<Post>` object.
+Get the paginated list of all posts.
 
 ### `GET` `/posts/{postid}`
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
-
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Get Details of a post
+`Post` object.
+Get details of a post.
 
 ### `POST` `/posts` 🔒 
+#### Headers
+`Authorization: Bearer <token>`
+
 #### Request
 ```json
 {
-  "username": "username",
-  "password": "Password"
+  "text": "Hello world!",
+  "hashtags": ["news", "tech"]
 }
 ```
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Create a new post
+`Post` object.
+Create a new post for the authenticated user.
 
 ### `DELETE` `/posts/{postid}` 🔒 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Headers
+`Authorization: Bearer <token>`
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Delete a given post
+`200 OK`
+Delete a given post.
 
 ### `PUT` `/posts/{postid}/like` 🔒 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Headers
+`Authorization: Bearer <token>`
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Like the given post
+`201 Created` (Returns new like count)
+Like the given post.
 
-### `DELETE` `/posts/{postid}/like` 🔒 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
-
-#### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Un-like the given post
-
-
+---
 
 ## Hashtag Related APIs
 
 ### `GET` `/hashtags` 📃 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+#### Query Parameters
+- `page` (int): Page number.
+- `size` (int): Items per page.
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-Top hashtags (default top 10)
+Spring Data `Page<Hashtag>` object.
+Get paginated list of top hashtags.
 
-### `GET` `/hashtags/{hashtag}/posts` 📃 
-#### Request
-```json
-{
-  "username": "username",
-  "password": "Password"
-}
-```
+### `GET` `/hashtags/{tag}/posts` 📃 
+#### Query Parameters
+- `page` (int): Page number.
+- `size` (int): Items per page.
 
 #### Response
-```json
-{
-  "jwt": "JSON.Web.Token"
-}
-```
-All posts of this given hashtag
+Spring Data `Page<Post>` object.
+All posts of the given hashtag.
