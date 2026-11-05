@@ -1,33 +1,20 @@
-# Welcome to the `twitter-backend` developer wiki!
-This is an incubating project undertaken by [@ohbus](https://github.com/ohbus), inspired by [@championswimmer](https://github.com/championswimmer)'s discussion from [here](https://twitter.com/championswimmer/status/1403193048360652800)
+# Documentation moved
 
-Application is intended to be developed parallelly to [this](https://github.com/scaleracademy/open-source-projects/discussions/81) discussion by [Scaler](https://discord.gg/8x9vUbMCJb)
+The maintained Moo documentation now lives with the source code and is
+published at [subho.xyz/twitter-backend-java](https://subho.xyz/twitter-backend-java/).
 
-## Summary
-A twitter-like social media site where
-- Anyone can post 240-character texts.
-- People can reply, like, or reshare the posts.
-- Users can follow each other.
-- The home feed shows posts from users that they follow.
-- Users will be notified when someone likes their posts, replies, or reshares them and when someone follows them.
-- Users and posts can be searched.
+This wiki was archived on 5 November 2026. Its existing pages remain available
+for historical links, but they may describe old APIs, dependencies, or project
+processes and will not receive updates.
 
-## Future Scope
-- Shifting to a microservices-based architecture
-- OAuth2 based login and connection
-- Email notifications service
-- Report posts
-- User's can send personal messages to each other 
-- Allow accounts to be private (only visible to followers) 
-- Turn on notifications for a particular user 
-- Bookmarking posts 
-- Topics 
-- Filtering keywords on hateful and abusive texts, eventually leading to permanent blocking
-- Trending Section with certain hashtags and topics based on tweets
-- _( Feel free to add your own wishlist, the Wikis are publicly editable )_
+## Current documentation
 
-***
+- [Getting started](https://subho.xyz/twitter-backend-java/getting-started/)
+- [Architecture](https://subho.xyz/twitter-backend-java/architecture/)
+- [API guide](https://subho.xyz/twitter-backend-java/api/)
+- [Generated API reference](https://subho.xyz/twitter-backend-java/api/reference/)
+- [Contributing](https://subho.xyz/twitter-backend-java/contributing/)
+- [Project information](https://subho.xyz/twitter-backend-java/project/)
 
-Please note that these scopes are mainly meant to be a part of the user's perspective.
-
-We will be defining similar development scopes as you know of JIRA epics which will be collated issues.
+Documentation changes should be proposed in the
+[main repository](https://github.com/ohbus/twitter-backend-java/tree/master/docs).
